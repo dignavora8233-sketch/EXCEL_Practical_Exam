@@ -8,7 +8,7 @@ This project uses a Superstore dataset obtained from Kaggle. It demonstrates how
 
 The main objective is to transform raw sales data into meaningful business insights through an easy-to-understand and interactive dashboard.
 
----
+
 
 ## 🎯 Project Objectives
 
